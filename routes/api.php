@@ -10,6 +10,7 @@ use App\Http\Controllers\Api\StaffController;
 use App\Http\Controllers\Api\UserController; 
 use App\Http\Controllers\Api\AddonController;
 use App\Http\Controllers\Api\FaqController;
+use App\Http\Controllers\Api\FeatureController;
 use App\Http\Controllers\Api\FeatureSectionController;
 use App\Http\Controllers\Api\FeatureSectionListController;
 
@@ -92,6 +93,7 @@ Route::apiResource('addon-subscriptions', AddonSubscriptionController::class);
 Route::apiResource('faqs', FaqController::class);
 Route::apiResource('feature-section-lists', FeatureSectionListController::class);
 Route::apiResource('feature-sections', FeatureSectionController::class);
+Route::apiResource('features', FeatureController::class);
 Route::apiResource('addons', AddonController::class);
 Route::apiResource('users', UserController::class);
 Route::apiResource('staffs', StaffController::class);
