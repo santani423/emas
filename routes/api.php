@@ -13,6 +13,8 @@ use App\Http\Controllers\Api\FaqController;
 use App\Http\Controllers\Api\FeatureController;
 use App\Http\Controllers\Api\FeatureSectionController;
 use App\Http\Controllers\Api\FeatureSectionListController;
+use App\Http\Controllers\Api\FileController;
+use App\Http\Controllers\Api\FormFieldController;
 
 Route::prefix('auth')->group(function () {
     Route::post('register', [AuthController::class, 'register']);
@@ -94,6 +96,8 @@ Route::apiResource('faqs', FaqController::class);
 Route::apiResource('feature-section-lists', FeatureSectionListController::class);
 Route::apiResource('feature-sections', FeatureSectionController::class);
 Route::apiResource('features', FeatureController::class);
+Route::apiResource('files', FileController::class);
+Route::apiResource('form-fields', FormFieldController::class);
 Route::apiResource('addons', AddonController::class);
 Route::apiResource('users', UserController::class);
 Route::apiResource('staffs', StaffController::class);
