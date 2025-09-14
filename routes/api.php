@@ -15,6 +15,26 @@ use App\Http\Controllers\Api\FeatureSectionController;
 use App\Http\Controllers\Api\FeatureSectionListController;
 use App\Http\Controllers\Api\FileController;
 use App\Http\Controllers\Api\FormFieldController;
+use App\Http\Controllers\Api\GuidanceController;
+use App\Http\Controllers\Api\JobBatchController;
+use App\Http\Controllers\Api\LanguageController;
+use App\Http\Controllers\Api\JobController;
+use App\Http\Controllers\Api\MediaController;
+use App\Http\Controllers\Api\ModelHasPermissionController;
+use App\Http\Controllers\Api\ModelHasRoleController;
+use App\Http\Controllers\Api\PackageController;
+use App\Http\Controllers\Api\PackageFeatureController;
+use App\Http\Controllers\Api\PaymentConfigurationController;
+use App\Http\Controllers\Api\PaymentTransactionController;
+use App\Http\Controllers\Api\PermissionController;
+use App\Http\Controllers\Api\RoleController;
+use App\Http\Controllers\Api\RoleHasPermissionController;
+use App\Http\Controllers\Api\SchoolSettingController;
+use App\Http\Controllers\Api\StaffSupportSchoolController;
+use App\Http\Controllers\Api\SubscriptionBillController;
+use App\Http\Controllers\Api\SubscriptionController;
+use App\Http\Controllers\Api\SubscriptionFeatureController;
+use App\Http\Controllers\Api\SystemSettingController;
 
 Route::prefix('auth')->group(function () {
     Route::post('register', [AuthController::class, 'register']);
@@ -92,16 +112,36 @@ Route::group(['prefix' => 'parent'], static function () {
 
 
 Route::apiResource('addon-subscriptions', AddonSubscriptionController::class);
+Route::apiResource('addons', AddonController::class);
 Route::apiResource('faqs', FaqController::class);
 Route::apiResource('feature-section-lists', FeatureSectionListController::class);
 Route::apiResource('feature-sections', FeatureSectionController::class);
 Route::apiResource('features', FeatureController::class);
 Route::apiResource('files', FileController::class);
 Route::apiResource('form-fields', FormFieldController::class);
-Route::apiResource('addons', AddonController::class);
-Route::apiResource('users', UserController::class);
-Route::apiResource('staffs', StaffController::class);
+Route::apiResource('guidances', GuidanceController::class);
+Route::apiResource('job-batches', JobBatchController::class);
+Route::apiResource('jobs', JobController::class);
+Route::apiResource('languages', LanguageController::class);
+Route::apiResource('medias', MediaController::class);
+Route::apiResource('model-has-permissions', ModelHasPermissionController::class);
+Route::apiResource('model-has-roles', ModelHasRoleController::class);
+Route::apiResource('package-features', PackageFeatureController::class);
+Route::apiResource('packages', PackageController::class);
+Route::apiResource('payment-configurations', PaymentConfigurationController::class);
+Route::apiResource('payment-transactions', PaymentTransactionController::class);
+Route::apiResource('permissions', PermissionController::class);
+Route::apiResource('role-has-permissions', RoleHasPermissionController::class);
+Route::apiResource('roles', RoleController::class);
+Route::apiResource('school-settings', SchoolSettingController::class);
 Route::apiResource('schools', SchoolController::class);
+Route::apiResource('staff-support-schools', StaffSupportSchoolController::class);
+Route::apiResource('staffs', StaffController::class);
+Route::apiResource('subscription-bills', SubscriptionBillController::class);
+Route::apiResource('subscription-features', SubscriptionFeatureController::class);
+Route::apiResource('subscriptions', SubscriptionController::class);
+Route::apiResource('system-settings', SystemSettingController::class);
+Route::apiResource('users', UserController::class);
  
  
  
