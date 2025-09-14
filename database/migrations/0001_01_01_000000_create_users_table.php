@@ -29,6 +29,7 @@ return new class extends Migration
             $table->string('fcm_id', 1024)->nullable();
             $table->rememberToken();
             $table->timestamp('email_verified_at')->nullable();
+            $table->boolean('two_factor_enabled')->default(0);
             $table->timestamps();
             $table->softDeletes();
         });

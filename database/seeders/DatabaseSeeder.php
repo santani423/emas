@@ -13,11 +13,12 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        // User::factory(10)->create();
-
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+        // Panggil UsersTableSeeder
+        $this->call(UsersTableSeeder::class);
+        $this->call(SchoolInstallationSeeder::class);
+        $this->call(SchoolsTableSeeder::class);
+        $this->call(RoleSeeder::class);
+        
+        $this->call(PermissionSeeder::class);
     }
 }

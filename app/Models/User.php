@@ -182,6 +182,8 @@ class User extends Authenticatable implements MustVerifyEmail {
         return $this->hasMany(Students::class, 'guardian_id');
     }
 
+    
+
     public function child() {
         return $this->hasMany(Students::class, 'guardian_id')->withTrashed();
     }
